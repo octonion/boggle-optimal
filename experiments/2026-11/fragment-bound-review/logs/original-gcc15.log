@@ -1,0 +1,9 @@
+In file included from boggle-optimal/src/main.cpp:110:
+boggle-optimal/src/pattern_bound.hpp: In constructor ‘{anonymous}::PatternBound::PatternBound(const {anonymous}::Dictionary&, int, int, int, size_t)’:
+boggle-optimal/src/pattern_bound.hpp:164:33: error: writing 1 byte into a region of size 0 [-Werror=stringop-overflow=]
+  164 |                 symbols_[id][j] = static_cast<uint8_t>(strings[id][j] - 'a');
+In file included from boggle-optimal/src/main.cpp:4:
+/workspace/scratch/3fdb9e6c7f21/toolchains/usr/include/c++/15/array:117:55: note: at offset 6 into destination object ‘std::array<unsigned char, 6>::_M_elems’ of size 6
+  117 |       typename __array_traits<_Tp, _Nm>::_Type        _M_elems;
+      |                                                       ^~~~~~~~
+cc1plus: all warnings being treated as errors

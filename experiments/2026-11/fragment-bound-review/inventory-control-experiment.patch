@@ -1,0 +1,12 @@
+--- a/src/pattern_bound.hpp
++++ b/src/pattern_bound.hpp
+@@ -212,7 +212,8 @@
+         if (work.possible.size() != gram_count_ || work.seen_keys.size() != hash_size_)
+             throw std::runtime_error("Workspace does not match pattern tables");
+         if (blanks == cells_) return total_points_;
+-        const bool all_possible = universal_[blank_mask] != 0;
++        const bool all_possible = true; // Benchmark control: sparse inventory only.
++        (void)blank_mask;
+         if (++work.generation == 0) { std::fill(work.possible.begin(), work.possible.end(), 0); ++work.generation; }
+         std::fill(work.seen_keys.begin(), work.seen_keys.end(), std::numeric_limits<uint32_t>::max());
+         size_t found = 0;

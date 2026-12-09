@@ -1,0 +1,7 @@
+src/main.cpp:114:9: error: private field 'rows_' is not used [-Werror,-Wunused-private-field]
+  114 |     int rows_, cols_, size_;
+      |         ^
+src/main.cpp:114:16: error: private field 'cols_' is not used [-Werror,-Wunused-private-field]
+  114 |     int rows_, cols_, size_;
+      |                ^
+2 errors generated.

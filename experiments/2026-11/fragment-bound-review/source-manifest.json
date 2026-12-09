@@ -1,0 +1,14 @@
+{
+  "base_commit": "31ad52e53ebd15ca5c3614f2fc68e1f4877c7daf",
+  "files": {
+    "src/main.cpp": "7399f0728dbac7c34be4a2ea760d3b322aa7a5d33822304cab29f423a06fd508",
+    "src/pattern_bound.hpp": "82c8acc4f6b274d484ef09c16476c846592e9e8c32a59dddc22c26fdf18673c7",
+    "tests/test_score.py": "5bb37efb304874c490b9ca0086316b958a95af0380b53c5b1a6460367ce0984f",
+    "tests/test_pattern_bound.py": "8862d71333b70ead18f5605b38f53cf3960a4445a1458b0be968815afec63e24",
+    "tests/test_workspace.cpp": "7dddb75836022dcd43b25ee42bb4ac498001254f14d760df76788723762d1e80",
+    "tools/benchmark_bounds.py": "9ea21667228e9d66d08a712ed9d278603e519c21f2e34ac22969ba2828eb3e35",
+    "tools/fetch_enable2k.py": "d54d5970d012d51d0b7c54ebba156f019486d84e220b103190abbe90f759cec5",
+    "Makefile": "e1ec05900403ff3cac12b679dfbb82309ca37ca363617ef8725d2e97f1beb05c",
+    ".github/workflows/ci.yml": "ec69369a4a7a3c3d46c9e8324cdb7a24e1b572ed9372219d59845bcdcdfa94b7"
+  }
+}

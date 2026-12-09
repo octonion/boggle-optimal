@@ -1,0 +1,38 @@
+diff --git a/src/main.cpp b/src/main.cpp
+index df8520a..f106a4f 100644
+--- a/src/main.cpp
++++ b/src/main.cpp
+@@ -111,7 +111,7 @@ struct Dictionary {
+ 
+ class Scorer {
+     const Dictionary& dict_;
+-    int rows_, cols_, size_;
++    int size_;
+     std::vector<uint32_t> neighbors_;
+     std::vector<uint32_t> seen_;
+     uint32_t generation_ = 0;
+@@ -139,7 +139,7 @@ class Scorer {
+ 
+ public:
+     Scorer(const Dictionary& dict, int rows, int cols)
+-        : dict_(dict), rows_(rows), cols_(cols), size_(grid_size(rows, cols)),
++        : dict_(dict), size_(grid_size(rows, cols)),
+           neighbors_(static_cast<size_t>(size_)), seen_(dict.entries.size(), 0) {
+         if (rows < 2 || cols < 2 || size_ > 25)
+             throw std::runtime_error("Grid must have at least 2 rows and columns, at most 25 cells");
+diff --git a/src/pattern_bound.hpp b/src/pattern_bound.hpp
+index e38a61a..be3f5e3 100644
+--- a/src/pattern_bound.hpp
++++ b/src/pattern_bound.hpp
+@@ -160,8 +160,10 @@ public:
+         if (strings.size() >= (uint64_t{1} << 30)) throw std::runtime_error("Too many distinct fragments");
+         symbols_.resize(strings.size());
+         for (size_t id = 0; id < strings.size(); ++id) {
++            // grams() limits fragments to length <= 6; keep the write checked
++            // even if that invariant changes.
+             for (size_t j = 0; j < strings[id].size(); ++j)
+-                symbols_[id][j] = static_cast<uint8_t>(strings[id][j] - 'a');
++                symbols_[id].at(j) = static_cast<uint8_t>(strings[id][j] - 'a');
+             for (const auto& p : patterns(strings[id]))
+                 matches_[--offsets_[p.first + 1]] = (static_cast<uint32_t>(id) << 2) | p.second;
+         }

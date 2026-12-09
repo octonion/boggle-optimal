@@ -1,0 +1,24 @@
+{
+  "base_commit": "31ad52e53ebd15ca5c3614f2fc68e1f4877c7daf",
+  "original_gcc15_optimized": "FAIL: reproduced stringop-overflow at array offset 6",
+  "checked_write_only_gcc15_optimized": "PASS: compiled main.cpp under unchanged warning flags",
+  "original_clang21_optimized": "FAIL: unused Scorer rows_ and cols_ fields",
+  "patched_gcc15_full_suite": "PASS",
+  "patched_gcc14_full_suite": "PASS",
+  "patched_clang21_full_suite": "PASS",
+  "patched_clang21_asan_ubsan_full_suite": "PASS (detect_leaks=0; no sanitizer recovery)",
+  "leak_sanitizer": "UNAVAILABLE: fatal ptrace environment error",
+  "warning_flags": "-Wall -Wextra -Wpedantic -Werror",
+  "optimized_flags": "-O3 -std=c++17",
+  "sanitizer_flags": "-O1 -g -std=c++17 -fsanitize=address,undefined -fno-omit-frame-pointer -fno-sanitize-recover=all",
+  "patch_check": "PASS: git apply --check --cached against pristine HEAD; git diff --check",
+  "remote_head_rechecked": "31ad52e53ebd15ca5c3614f2fc68e1f4877c7daf (open, unmerged)",
+  "remote_mutations": false,
+  "prior_ci_run": {
+    "run_id": 41181509681,
+    "optimized_gcc": "failure",
+    "enable2k": "success",
+    "sanitizer_step": "success",
+    "sanitizer_job": "cancelled"
+  }
+}
