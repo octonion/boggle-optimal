@@ -1,0 +1,5 @@
+{
+  "gcc14": "g++-14 (Debian 14.2.0-19) 14.2.0\nCopyright (C) 2024 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+  "gcc15": "x86_64-linux-gnu-g++-15 (Debian 15.3.0-6) 15.3.1 20261115\nCopyright (C) 2025 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+  "clang21": "Debian clang version 21.1.8 (3~bpo13+2)\nTarget: x86_64-pc-linux-gnu\nThread model: posix\nInstalledDir: /workspace/scratch/de28b9adb1de/deps/toolchains/usr/lib/llvm-21/bin\n"
+}

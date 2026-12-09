@@ -66,3 +66,5 @@ MIT. See [LICENSE](LICENSE).
 [November inventory, partition and cardinality experiments](experiments/2026-11/). The archived round-two report gives the dictionary hash and the exact scope of each search.
 
 [Precursor manuscripts and research code](archive/2026-11-precursors/).
+
+[November fragment-bound review, pruning measurements and exact leaf checks](experiments/2026-11/fragment-bound-review/).

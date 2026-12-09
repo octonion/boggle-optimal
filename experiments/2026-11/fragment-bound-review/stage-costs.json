@@ -1,0 +1,149 @@
+{
+  "source_report_sha256": "348b233f89c0e307872c2862ed6b02a6aa3f18ebe629353f9d2be33ef3253ee0",
+  "binary_sha256": "152b83eff41c8f21f7bf546f8b0c86b7127a025babb6cb977963565935007945",
+  "control_binary_sha256": "26bb021c1527c500ffd2da4a6e45e0809a3beff0b3db7ec510e17e8589fe7227",
+  "dictionary_sha256": "f1e9b50e535a31d0d8451f7b373bb7966637d225e256a7c485983a0c7545fcd3",
+  "control_equal_to_inventory": true,
+  "control_timing": {
+    "boards": 1104,
+    "repeat": 3,
+    "seconds": 5.97202842,
+    "setup_seconds": 0.264486615,
+    "checksum": 2390242746,
+    "pruned": 84,
+    "threshold": 3625,
+    "method": "patterns",
+    "force": false,
+    "window": 4,
+    "table_bytes": 4299460,
+    "workspace_bytes": 282856
+  },
+  "stages": [
+    {
+      "baseline": "inventory",
+      "candidate": "patterns-4",
+      "survivors": 1076,
+      "additional_pruned": 133,
+      "timing": {
+        "boards": 1076,
+        "repeat": 3,
+        "seconds": 5.07849848,
+        "setup_seconds": 0.230527444,
+        "checksum": 2129549541,
+        "pruned": 399,
+        "threshold": 3625,
+        "method": "patterns",
+        "force": false,
+        "window": 4,
+        "table_bytes": 4299460,
+        "workspace_bytes": 282856
+      },
+      "ms_per_additional_prune": 12.728066365914788
+    },
+    {
+      "baseline": "patterns-4",
+      "candidate": "patterns-5",
+      "survivors": 943,
+      "additional_pruned": 20,
+      "timing": {
+        "boards": 943,
+        "repeat": 3,
+        "seconds": 5.28860563,
+        "setup_seconds": 0.638958669,
+        "checksum": 2010616281,
+        "pruned": 60,
+        "threshold": 3625,
+        "method": "patterns",
+        "force": false,
+        "window": 5,
+        "table_bytes": 72566284,
+        "workspace_bytes": 902168
+      },
+      "ms_per_additional_prune": 88.14342716666667
+    },
+    {
+      "baseline": "patterns-5",
+      "candidate": "patterns-6",
+      "survivors": 923,
+      "additional_pruned": 18,
+      "timing": {
+        "boards": 923,
+        "repeat": 3,
+        "seconds": 6.30556443,
+        "setup_seconds": 5.23034642,
+        "checksum": 1911152157,
+        "pruned": 54,
+        "threshold": 3625,
+        "method": "patterns",
+        "force": false,
+        "window": 6,
+        "table_bytes": 1650882724,
+        "workspace_bytes": 1499112
+      },
+      "ms_per_additional_prune": 116.76971166666668
+    },
+    {
+      "baseline": "patterns-4",
+      "candidate": "patterns-4-forced",
+      "survivors": 943,
+      "additional_pruned": 82,
+      "timing": {
+        "boards": 943,
+        "repeat": 3,
+        "seconds": 12.4116299,
+        "setup_seconds": 0.466702302,
+        "checksum": 1779620304,
+        "pruned": 246,
+        "threshold": 3625,
+        "method": "patterns",
+        "force": true,
+        "window": 4,
+        "table_bytes": 4299460,
+        "workspace_bytes": 282856
+      },
+      "ms_per_additional_prune": 50.45378008130081
+    },
+    {
+      "baseline": "patterns-5",
+      "candidate": "patterns-5-forced",
+      "survivors": 923,
+      "additional_pruned": 74,
+      "timing": {
+        "boards": 923,
+        "repeat": 3,
+        "seconds": 13.8719853,
+        "setup_seconds": 0.639948663,
+        "checksum": 1623482034,
+        "pruned": 222,
+        "threshold": 3625,
+        "method": "patterns",
+        "force": true,
+        "window": 5,
+        "table_bytes": 72566284,
+        "workspace_bytes": 902168
+      },
+      "ms_per_additional_prune": 62.48642027027027
+    },
+    {
+      "baseline": "patterns-6",
+      "candidate": "patterns-6-forced",
+      "survivors": 905,
+      "additional_pruned": 68,
+      "timing": {
+        "boards": 905,
+        "repeat": 3,
+        "seconds": 20.3104602,
+        "setup_seconds": 5.15171199,
+        "checksum": 1506832098,
+        "pruned": 204,
+        "threshold": 3625,
+        "method": "patterns",
+        "force": true,
+        "window": 6,
+        "table_bytes": 1650882724,
+        "workspace_bytes": 1499112
+      },
+      "ms_per_additional_prune": 99.56107941176471
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+/workspace/scratch/de28b9adb1de/deps/toolchains/usr/bin/clang++-21  -O3 -std=c++17 -Wall -Wextra -Wpedantic -Werror src/main.cpp -o boggle-optimal
+/workspace/scratch/de28b9adb1de/deps/toolchains/usr/bin/clang++-21  -O3 -std=c++17 -Wall -Wextra -Wpedantic -Werror tests/test_workspace.cpp -o tests/test-workspace
+python3 tests/test_score.py ./boggle-optimal
+PASS: 15625 exact 2x3 boards and 250 partial-board bounds
+python3 tests/test_pattern_bound.py ./boggle-optimal
+PASS: 729 independent scores; 4096 partial boards x 5 window lengths; 8287 fragment and 16835 synchronized improvements; all completions, simultaneous forcing, monotonicity, symmetries and invalid input
+./tests/test-workspace tests/words-small.txt
+PASS: 26 simultaneous letter bounds vs separate scalar evaluations, shared tables, workspaces, generation wrap
