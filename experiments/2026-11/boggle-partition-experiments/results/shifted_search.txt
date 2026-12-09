@@ -1,0 +1,9 @@
+dictionary_seconds=0.0546996
+seeded 0 repeats 101 direct_us 2473.64 split_us 3869.71
+nodes 34844 leaves 3418 best 545
+nodes 26471 leaves 1164 best 68
+nodes 35575 leaves 3666 best 477
+seeded 1 repeats 101 direct_us 1637.93 split_us 2779.34
+nodes 21422 leaves 935 best 545
+nodes 22267 leaves 704 best 68
+nodes 22721 leaves 1084 best 477

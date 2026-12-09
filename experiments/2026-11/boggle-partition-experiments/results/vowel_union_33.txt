@@ -1,0 +1,8 @@
+0 fixed_types= tested=84 passed=84 maxbound=1498 boards_tested=181440 boards_passed=181440
+1 fixed_types=a tested=252 passed=252 maxbound=1498 boards_tested=181440 boards_passed=181440
+2 fixed_types=as tested=1512 passed=1464 maxbound=1376 boards_tested=181440 boards_passed=175680
+3 fixed_types=ast tested=7320 passed=3764 maxbound=1071 boards_tested=175680 boards_passed=90336
+4 fixed_types=astr tested=15056 passed=1888 maxbound=860 boards_tested=90336 boards_passed=11328
+5 fixed_types=astrp tested=5664 passed=288 maxbound=639 boards_tested=11328 boards_passed=576
+6 fixed_types=astrpl tested=576 passed=0 maxbound=545 boards_tested=576 boards_passed=0
+best_or_threshold=545 build=0.0136428 total=0.411054

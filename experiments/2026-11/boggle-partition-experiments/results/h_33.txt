@@ -1,0 +1,4 @@
+hit eesatrldh sehratdel 469
+hit eesatrldh delratseh 469
+bags 13543 nodes 21669237 leaves 16446 cuts 15979552 hits 2
+seconds 9.58714

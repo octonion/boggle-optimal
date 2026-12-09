@@ -1,0 +1,2 @@
+best 1473 board stndaieeplsr nodes 217593 leaves 29176 cuts 77753
+seconds 0.172768

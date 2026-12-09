@@ -1,0 +1,622 @@
+aaaceorsttu p:2246 h:2135 m:2132 b:2129
+aaaceorsttu k:1707
+aaadeilmmst p:1847 c:1826 b:1806
+aaaeglnorsu c:2562 m:2547 p:2420 b:2210
+aaaeglnorsu h:1915 v:1906 f:1862 y:1822
+aaaeglnorsu w:1741 k:1660
+aaaeimnortu p:1854 b:1734
+aabbeelnstu m:1968 g:1790 c:1713
+aabcdeelnru k:1956 y:1757 v:1733 f:1677
+aabceglpstu y:1765 k:1761
+aabcehilops k:1987 y:1714 v:1681
+aabceillrrs v:1855 k:1774 y:1740 f:1717
+aabceiorstv q:2623 x:2464 z:2408 j:2279
+aabceklmstu w:1665
+aabcgimnost k:2101 y:2025 w:1861 f:1811
+aabcgimnost v:1754 q:1747 x:1713 z:1709
+aabcgimnost j:1666
+aabchlorstu y:2017 k:2015 f:1843 w:1771
+aabchlorstu v:1669
+aabdeghoprs y:1871 w:1817 k:1660
+aabdehlnrsw v:1766
+aabdeiorstu v:3775 k:3530 w:3472 f:3406
+aabdeiorstu y:3392 q:3232 x:3083 z:3068
+aabdeiorstu j:2951
+aabeeloprsw v:1945
+aabeilrsuwy v:1700
+aaccdeiilrs p:2497 m:2449 h:2274 b:2175
+aaccdeiilrs v:2062 u:2036 k:1933 f:1903
+aaccdeiilrs g:1841 y:1785
+aacddehkors w:1829
+aacdehinppr m:1794
+aacdehmprss y:2209 k:2154 b:2101 w:2049
+aacdehmprss f:1864 q:1858 v:1813 z:1758
+aacdehmprss j:1737 x:1706
+aacdilpprst h:1698 y:1698 m:1668
+aacefhlnrst k:2838 w:2533 v:2454 q:2179
+aacefhlnrst x:2145 z:2076 j:2028
+aacehilmrtt p:2494 b:2268 y:2148 k:1886
+aacehilmrtt f:1880 v:1832 w:1703 q:1666
+aacehlpprrs m:1673
+aaceimrstvy q:1833
+aaddeemnrtu p:1826 b:1823
+aaddginorst p:2659 m:2620 c:2531 b:2356
+aaddginorst h:1995 y:1941 w:1922 k:1832
+aaddginorst v:1806 f:1804 q:1710
+aadeginostx q:1702 z:1687
+aadgimnoprt y:2032 b:1942 w:1727 f:1704
+aadgimnoprt k:1666 v:1666
+aaeehlmpstt b:1772
+aaeeiklprsw v:1961
+aaeeillnrty v:1796
+aaeemmnrstt l:2321 g:2187 d:2125 o:2095
+aaeemmnrstt c:2076 p:2005 u:1990 h:1780
+aaeemmnrstt b:1772
+aaefgorrstu v:1743 w:1705
+aaefilnnprt k:1672
+aaeghinnsty w:1781
+aaeginopstx q:1772 z:1676
+aaeglmosstt p:1805 b:1735
+aaeglossttu c:1969 p:1930 b:1910 m:1690
+aaehklrsstw v:1802 q:1675
+aafhinprsst k:1709
+aaghiknrsty w:1748
+abbcdeilssu m:2210 p:2146 k:1774 h:1760
+abbdehiinrs m:2132 p:1948 k:1817 w:1679
+abbdeillnrr g:1831
+abbdeilnrtu g:3987 c:3516 m:3441 p:3231
+abbdeilnrtu y:2962 f:2870 k:2805 h:2798
+abbdeilnrtu v:2686 w:2568 q:2455 z:2349
+abbdeilnrtu j:2304 x:2298
+abcddekrstu w:2062 v:1866 q:1845 j:1841
+abcddekrstu x:1756 z:1741
+abcddelostw v:1710
+abcdeknrsuy w:2332 v:2054 q:1987 j:1983
+abcdeknrsuy z:1925 x:1895
+abcdeloorst k:4108 w:3907 f:3770 y:3683
+abcdeloorst v:3677 q:3168 z:3060 x:3048
+abcdeloorst j:2976
+abcdemprstw v:1655
+abceeimmnst k:1732
+abceeinprrs k:2777 v:2411 f:2375 w:2319
+abceeinprrs y:2216 q:2121 z:1954 x:1873
+abceeinprrs j:1836
+abceelnprst y:4345 k:4338 v:3979 w:3814
+abceelnprst f:3781 q:3522 x:3503 z:3407
+abceelnprst j:3308
+abceenorttu y:1689
+abcefillnor k:1963 v:1808 w:1681
+abcefiopsst k:1848
+abceghkrssu w:1676
+abceinoprrs k:3368 w:3169 v:3092 y:3003
+abceinoprrs f:2991 z:2774 q:2671 x:2544
+abceinoprrs j:2487
+abcenprssuu k:1856
+abcfhiorsst k:1917
+abcgiinostu k:1842
+abciilnorsu y:2011 k:1994 f:1966 v:1925
+abddegginst w:1741
+abddeilmmrs y:2523 w:2358 k:2311 f:2260
+abddeilmmrs v:2164 q:1995 z:1991 x:1913
+abddeilmmrs j:1908
+abddeinrstz q:2368 j:1977
+abdeeijrstt q:2325
+abdefillsst w:2037 k:1991 v:1871 q:1840
+abdefillsst x:1687
+abdeghirssu k:2591 f:2482 y:2477 w:2432
+abdeghirssu v:2426 q:2333 j:2191 z:2172
+abdeghirssu x:2109
+abdegijlnsu q:1971
+abdegikmrrs w:1979 v:1867 q:1830 z:1781
+abdegikmrrs j:1677 x:1655
+abdegllmnsu y:2054 f:1856 k:1821 w:1755
+abdehknrssy w:1747
+abdeimnosss w:1749 y:1741 k:1732 v:1655
+abdeinoopst w:2751 k:2703 y:2611 v:2559
+abdeinoopst z:2495 q:2393 f:2372 x:2358
+abdeinoopst j:2207
+abdeinrrstv q:3051 z:2789 x:2722 j:2652
+abdeklmprsy w:2069 v:1799 q:1722 z:1682
+abdelmnprru y:1907
+abdelmorssv q:1971 z:1894 j:1857 x:1840
+abeeegnrstt v:2032 y:1919 w:1875 k:1785
+abeeegnrstt f:1778 q:1695
+abeehorstux q:1760
+abeennprsty w:1834 k:1788
+abefhlrstuu k:1988 w:1968 v:1902 x:1697
+abefhlrstuu q:1685 z:1680 j:1669
+abefoorrsty w:1704 k:1690
+abefoprstuy k:2415 w:2385 v:2277 q:2097
+abefoprstuy x:1992 j:1960 z:1954
+abeghilnott y:1768 w:1743 k:1706 f:1702
+abeghilnott v:1699
+abegiillstu f:1748 y:1672
+abegikmnsty w:2040 q:1818 v:1807 z:1758
+abegikmnsty x:1691 j:1668
+abegilnorty v:3736 w:3618 f:3616 k:3438
+abegilnorty q:3110 z:3041 x:2878 j:2856
+abegilpstuy f:2035 k:1990 v:1851 w:1818
+abegilpstuy q:1737 x:1717 z:1715 j:1651
+abeglnrsssu y:1803 k:1687 f:1663
+abehhilmost y:2102 w:2062 k:2051 f:2014
+abehhilmost v:1927 z:1767 q:1746 x:1733
+abeillossst k:1815 f:1800 w:1729 y:1715
+abeillossst v:1709
+abeilmorssv q:2639 z:2578 x:2480 j:2387
+abelorrstvw q:2157 z:2011 x:2002 j:1968
+abelprsttyy w:1831 f:1725 k:1723
+abghilnostw v:1953 q:1899 z:1868 j:1846
+abghilnostw x:1806
+accceilnsty k:1772 v:1687
+acccelprstu y:2185 k:2113 b:2045 f:1888
+acccelprstu v:1767 w:1702
+accdehorssy k:1903 w:1815
+accdeiossst p:1962 m:1817
+accdelmrrsu p:2308 b:2257 k:1878 f:1711
+accdelmrrsu y:1710
+accdelprstu y:3392 k:3317 b:3301 f:3042
+accdelprstu w:2805 v:2776 q:2653 x:2559
+accdelprstu j:2521 z:2468
+accefiilmrs k:1845 v:1660
+acceflopprs k:1673
+accegknoprs w:1844
+accehiirssu p:1949 m:1810
+accehorstvw q:1772 x:1734
+acceiklnstx q:1713
+accgiinorsu m:1905 h:1799 p:1710
+acddeflmnor k:1662 w:1651
+acddegnnrsu p:1759 h:1751 m:1696 b:1693
+acddehhnost p:1876 m:1679
+acddehilnnr p:1825 m:1779 b:1715 y:1664
+acdeeeghinr m:2178 p:2158 v:1938 b:1845
+acdeeeghinr w:1750 k:1736 f:1721
+acdeeeginrt m:3506 p:3292 h:3212 v:2978
+acdeeeginrt f:2902 b:2621 k:2522 w:2478
+acdeeeginrt y:2411 x:2261 q:2258 z:2196
+acdeeeginrt j:2116
+acdeeehirrt p:2538 m:2181 b:1962 f:1953
+acdeeehirrt v:1910 w:1905 k:1762 y:1677
+acdeegghors p:2474 m:2212 w:2053 b:2021
+acdeegghors k:1903 y:1794 v:1785 f:1781
+acdeehiknrs w:4126 v:4080 q:3524 z:3063
+acdeehiknrs x:3057 j:3050
+acdeehorsuw v:2534 x:2001 z:1937 q:1920
+acdeehorsuw j:1889
+acdeeilossu p:3382 m:2912 b:2487 h:2373
+acdeeilossu v:2229 f:2000 k:1929 y:1737
+acdeeilossu x:1681 w:1674 q:1665
+acdeffikors v:1794 w:1746
+acdefgilorv z:1701
+acdefilssty k:2422 w:2203 v:2179 q:2049
+acdefilssty x:1922 z:1801 j:1738
+acdegghloru p:1723 b:1662 m:1658
+acdeggnrstt h:2042 p:1955 y:1788 m:1715
+acdeggnrstt b:1654
+acdehhinsst p:3392 m:3090 k:2657 w:2626
+acdehhinsst y:2450 b:2438 f:2357 v:2340
+acdehhinsst q:2261 x:2044 z:2029 j:2003
+acdehhmnrst p:2935 y:2614 k:2491 b:2447
+acdehhmnrst w:2390 f:2216 v:2123 q:2010
+acdehhmnrst x:1957 z:1938 j:1927
+acdehiknstx q:2017 j:1807 z:1793
+acdehirrsvy q:1753
+acdehlmssuu p:1843
+acdehmnsstt p:1806 y:1691
+acdeilnoqqs m:2596 p:2464 h:2054 b:1948
+acdeilnoqqs k:1938 v:1918 y:1841 f:1788
+acdeilnoqqs w:1726
+acdeilrssuz q:2064 j:1814
+acdeinrsswy v:2305 q:2008 z:1865 x:1831
+acdeinrsswy j:1749
+acdeklnoost w:2614 v:2384 z:2189 q:2110
+acdeklnoost j:2054 x:2047
+acdelostuvy x:1896 q:1888 z:1874 j:1832
+acdemrrstuu p:2529 b:2073 k:1828 f:1826
+acdemrrstuu y:1738
+acdhinrstuy k:2104 f:1950 w:1888 q:1708
+acdhinrstuy v:1671
+aceeeehirst p:2688 m:2406 v:1805 k:1799
+aceeeehirst w:1787 b:1771 f:1711
+aceeeiprstz q:1988
+aceefhilors v:3563 k:3341 w:2910 q:2613
+aceefhilors z:2539 x:2441 j:2342
+aceegmnortt p:1920 b:1658
+aceehilmsst p:4558 b:3328 k:3226 f:3153
+aceehilmsst y:3098 v:2990 w:2893 q:2763
+aceehilmsst x:2676 z:2632 j:2406
+aceehiprsst k:5432 w:5301 v:5068 f:5013
+aceehiprsst y:4905 b:4899 q:4779 x:4446
+aceehiprsst z:4376 j:4162
+aceeilnprtx q:2374 z:2149 j:2086
+aceeilrttuy f:1900 v:1782
+aceeiorsttz q:2257 j:1718
+aceelmprstv x:2930 q:2868 z:2777 j:2695
+aceenppsstu h:1995
+aceffiimors p:1710
+acefghinprt k:2537 w:2523 v:2306 q:2220
+acefghinprt z:2136 x:2121 j:2061
+acefgiilsst k:1667
+acefimnnrsy k:1885
+aceflnopstx q:1724 z:1678
+aceflnrstty k:2328 w:2122 v:1968 q:1845
+aceflnrstty x:1787 j:1690 z:1689
+acegginostt m:2856 p:2740 h:2649 b:2328
+acegginostt k:2124 v:2093 w:2082 q:2055
+acegginostt f:2044 y:2033 x:1925 z:1797
+acegginostt j:1753
+aceghimmnot p:1984
+aceghknoprs w:2726 v:2346 x:2147 q:2139
+aceghknoprs z:2139 j:2122
+aceghoprstt y:3292 b:3068 w:3015 k:2948
+aceghoprstt f:2796 v:2764 q:2703 x:2633
+aceghoprstt z:2523 j:2521
+acegijmnrsy q:1759
+acegirrstty f:2028 k:2006 v:1856 w:1804
+acegirrstty q:1767
+acegorrrstt p:2164 h:1980 m:1746 b:1730
+acegorrrstt y:1693 f:1675
+acehhkrsstu w:2072 v:1760 q:1756
+acehhlnopss y:1712 k:1677
+aceiillnrsy k:2163 v:2126 f:1951 q:1734
+aceiillnrsy w:1670
+aceiilnnssu p:2415 m:2206
+aceiklnpsuy w:2437 v:2430 q:2326 x:2191
+aceiklnpsuy z:2093 j:2086
+aceilnossvx q:1701 z:1674
+aceinprsssu k:2710 b:2679 f:2431 y:2383
+aceinprsssu v:2357 w:2297 q:2106 z:2045
+aceinprsssu x:1993 j:1991
+aceinsssstu p:2036 m:1972 h:1935
+aceioprrstx q:3067 z:2770 j:2609
+aceknnoprst w:3038 v:2799 q:2670 x:2540
+aceknnoprst j:2520 z:2497
+acemnrstuxy j:1651 q:1651
+acenoprstuw v:3925 q:3606 j:3512 x:3501
+acenoprstuw z:3394
+acimnopssst y:1876 k:1757 b:1735
+addeeflortu v:1931 w:1812
+addeeglmrrt p:1657
+addegimnors p:5250 b:5183 w:4738 v:4288
+addegimnors f:4227 y:4178 k:4111 z:3816
+addegimnors q:3686 j:3557 x:3544
+addegimnpst y:2653 w:2571 b:2566 k:2415
+addegimnpst v:2352 f:2292 q:2209 x:2131
+addegimnpst z:2126 j:2037
+addegorstuu p:2624 c:2544 b:2451 h:2265
+addegorstuu m:2133 w:1900 f:1863 y:1857
+addegorstuu v:1720 k:1685
+addehinostv q:1695 x:1675 z:1655
+addeilorstw v:4174 q:3533 z:3347 x:3316
+addeilorstw j:3231
+adeeglnssuu m:1793 c:1695 b:1652
+adeeglprsvy q:2107 z:2082 j:2055 x:2047
+adeeilmoors p:4595 b:4206 v:3642 f:3416
+adeeilmoors w:3084 y:3028 k:2945 z:2751
+adeeilmoors q:2673 x:2523 j:2408
+adeeilmprrs b:4615 v:4589 f:4301 y:4287
+adeeilmprrs k:4090 w:4064 q:3833 x:3606
+adeeilmprrs z:3508 j:3397
+adeeilorssw v:3949 q:2600 z:2474 x:2423
+adeeilorssw j:2291
+adeeinrrrsw v:2345 q:1856
+adeemmnpprs u:1907 c:1837 g:1759 h:1682
+adeffhorsst p:2718 w:2302 m:2231 b:2183
+adeffhorsst y:1980 k:1953 v:1841 q:1765
+adefiklnrsw v:3051 q:2642 x:2542 z:2539
+adefiklnrsw j:2500
+adefilosstu v:3016 k:2947 w:2828 x:2574
+adefilosstu q:2507 z:2505 j:2456
+adefilsstuu k:1784 v:1772 w:1684
+adefimrstuz q:2045 j:1880
+adefinrrssu k:2351 w:2235 v:2060 q:1874
+adefinrrssu z:1813 j:1761 x:1757
+adeflmorsvv w:1713
+adeghiopsty w:2100 k:1935 f:1856 v:1847
+adeghiopsty x:1786 q:1744 z:1706
+adeghmnossy w:1715
+adegiilpsty f:2013 v:1977 w:1962 k:1893
+adegiilpsty q:1837 x:1715 z:1674
+adegijrsstu q:1965
+adegilntuww m:1742 c:1671
+adegilopswy v:1939 q:1667 x:1660
+adegimnrrrt p:2126 b:1941 y:1874 f:1827
+adegimnrrrt w:1800 v:1671
+adeginsstuy w:2595 k:2446 f:2412 v:2314
+adeginsstuy q:2151 x:2019 z:2002 j:1986
+adegiorrsww p:1999 m:1932 b:1851 c:1742
+adegiorrsww h:1676
+adegmnoprru b:2063 w:1976 y:1964 f:1830
+adegmnoprru v:1745 k:1711
+adehhiorsss p:2002 c:1712
+adehhoorsty w:1886
+adehiilrssy v:2208 w:2196 f:2137 k:2123
+adehiilrssy q:1858
+adehikmmnst w:2003 v:1790 q:1667
+adehilloprt y:3163 b:2898 w:2614 f:2582
+adehilloprt v:2504 k:2408 q:2259 z:2215
+adehilloprt x:2201 j:2082
+adehirsstwx q:2233 z:2053 j:2008
+adehlnqqrsu p:1666
+adehmorstwz q:2003 j:1868
+adeiilnsttx q:1857
+adeiimnossw v:1886 z:1731
+adeiimprrsu b:2319 k:2043 f:2032 y:1985
+adeiimprrsu w:1913 v:1897 q:1732 z:1702
+adeiimprrsu j:1675 x:1652
+adeikkpprrs c:1724
+adeiklorsuz q:1706
+ademnorsszz p:1660
+adeprsssttu b:2249 y:1903 w:1793 k:1775
+adeprsssttu f:1760
+adgnoprstuy w:2146 k:1976 f:1906 v:1764
+adgnoprstuy j:1755 q:1684 x:1679 z:1667
+adhillmnrst p:1706
+adimnosstuy k:1711 w:1703 f:1652
+aeeeeinnsst r:1847
+aeeeghlrstt p:2509 b:2312 m:2200 w:2036
+aeeeghlrstt y:2000 v:1984 f:1911 k:1791
+aeeeghlrstt z:1651
+aeeeilmnrtw v:1835
+aeefghkorst w:1997 v:1858
+aeefiknrrsu w:1677
+aeefiprrstz q:1927
+aeeggilsstu m:2000 p:1883 b:1813 h:1710
+aeeggioppst l:1663
+aeegiinrrsw v:2249
+aeegiprstww v:1844 y:1786 k:1766 b:1748
+aeegiprstww f:1728
+aeegmnrrsuy v:1682
+aeehiilmort p:2039 b:1740
+aeehnprstuz q:1812 j:1796
+aeeiimmnrrs d:2128 g:1913 l:1690
+aeeilllnrsy v:1701
+aeeiloprsss v:3001 b:2583 k:2466 f:2433
+aeeiloprsss y:2356 w:2351 q:2196 x:2138
+aeeiloprsss z:2051 j:1941
+aeeilpprrsw v:2163 q:1723
+aeeinrsstww l:3976 d:3925 g:3707 p:3680
+aeeinrsstww c:3435 m:3336 h:3287 o:3101
+aeeinrsstww k:2842 u:2775 v:2769 f:2663
+aeeinrsstww b:2641 q:2521 y:2445 x:2165
+aeeinrsstww z:2090 j:2024
+aeeinssttyy l:1765
+aeeklprstux q:1886 z:1841 j:1825
+aeellnorssu c:3320 p:2789 g:2623 m:2281
+aeellnorssu b:2190 v:2132 h:2006 f:1967
+aeellnorssu k:1700 w:1671
+aeelnorrssw v:2259
+aeeloqqrstt p:2308 c:2090 d:1948 b:1898
+aeeloqqrstt m:1817 h:1726
+aeemnoprsss w:1965 k:1917 y:1888 b:1860
+aeemnoprsss v:1756 f:1693
+aeenooprssu b:1849 k:1835 w:1770 v:1757
+aeenooprssu y:1674
+aeffgiilnst m:2835 c:2605 p:2587 h:2510
+aeffgiilnst b:2282 k:2267 v:2187 w:2161
+aeffgiilnst y:2160 q:2050 x:1848 z:1827
+aeffgiilnst j:1678
+aeffiinostu c:1737
+aefgghilnrt w:2230 k:2116 v:2106 q:1912
+aefgghilnrt z:1871 x:1852 j:1780
+aefghimrstu w:2669 k:2651 v:2503 z:2362
+aefghimrstu q:2307 x:2264 j:2182
+aefllnrstuy k:2262 w:2150 v:2073 x:1803
+aefllnrstuy q:1778 j:1746 z:1711
+aeggiilnoru m:2128 c:2026 p:1913 b:1886
+aeggiilnoru f:1781 v:1776
+aeghhlnossu c:1805 m:1692 p:1659
+aeghilnorsu p:6581 m:6474 b:5571 v:5332
+aeghilnorsu f:5026 y:4738 w:4682 k:4680
+aeghilnorsu j:3969 z:3964 q:3919 x:3840
+aegiinpprsw v:1952 z:1722 q:1669
+aegikllnpsy w:2209 v:2060 q:1892 x:1735
+aegikllnpsy z:1734 j:1731
+aegilopprsw v:2391 z:1883 q:1838 x:1794
+aegilopprsw j:1788
+aeginoopprt c:2484 m:2312 h:1901 b:1843
+aeginoopprt y:1725
+aehiilmnpst y:3609 b:3440 k:3323 f:3306
+aehiilmnpst w:3151 v:3052 q:2963 z:2870
+aehiilmnpst x:2831 j:2615
+aehilmoppst y:2984 b:2840 f:2597 k:2572
+aehilmoppst w:2546 v:2422 q:2349 x:2326
+aehilmoppst z:2319 j:2171
+aehiloprssu b:4062 v:3964 y:3573 f:3549
+aehiloprssu k:3487 w:3457 q:3027 z:2942
+aehiloprssu j:2939 x:2936
+aehilrsstuw v:3610 q:3122 x:2945 z:2933
+aehilrsstuw j:2856
+aehmnnoprrs y:1803 w:1786
+aeiijlprstt q:1930
+aeiilnstuvy q:1874
+aeijmorstvy q:1658
+aeikmnpprst w:3099 v:2908 q:2897 z:2679
+aeikmnpprst x:2632 j:2561
+aeikmrrsstu w:2357 v:2347 q:2321 z:2103
+aeikmrrsstu x:2096 j:2013
+aeillmnosvv p:1696
+aeillnorsst p:7650 c:7440 g:7189 m:6688
+aeillnorsst d:6454 b:5877 h:5864 u:5648
+aeillnorsst f:5181 v:5064 k:4897 w:4735
+aeillnorsst y:4734 q:4467 x:3915 z:3908
+aeillnorsst j:3853
+aeillnpssuy k:2048 v:1891 f:1786 w:1762
+aeilmnopsxx y:1770 k:1768 b:1733
+aeilmnortuv q:2529 z:2434 x:2422 j:2371
+aeilnnoprss v:3972 k:3777 b:3695 y:3563
+aeilnnoprss w:3490 f:3452 q:3042 x:3032
+aeilnnoprss z:2963 j:2872
+aeilnssttvy q:2098 x:1951 z:1825 j:1787
+aeilopprtvv d:1791 c:1654
+aeiloprsttu b:6174 f:5524 y:5390 v:5352
+aeiloprsttu k:4833 w:4758 q:4577 z:4305
+aeiloprsttu x:4286 j:4215
+aeimnnnoors p:1779
+aekloorsstu v:2418 w:2399 q:1892 j:1821
+aekloorsstu z:1793 x:1785
+aeknoprrstt w:2550 q:2225 v:2199 x:2025
+aeknoprrstt j:2014 z:2003
+aellmmnrsst o:2563 u:2103 p:2003 h:1746
+aellmmnrsst c:1744 d:1697 g:1669
+aelmmprssst y:2034 b:1773 w:1753 k:1687
+aelnprsstwx q:1781 z:1756 j:1716
+aelnrssstty w:1754
+aeoprsttvwy q:1695
+affinorstuu g:1829 c:1742
+agilmmnprsu b:2034 y:2011 k:1813 f:1776
+agilmmnprsu w:1683
+bbehlorsstu p:2492 m:2414 y:2171 w:2085
+bbehlorsstu f:1946 k:1858 v:1835 q:1744
+bbehlorsstu j:1736 x:1655
+bcdeimorssu k:2559 v:2333 f:2326 w:2321
+bcdeimorssu y:2203 x:2092 q:2009 z:2001
+bcdeimorssu j:1961
+bcefinorstt k:2531 w:2295 q:2176 v:2168
+bcefinorstt x:2022 j:1978 z:1966
+bcehnorrsty w:1701
+bceimmnorst k:2506 w:2363 y:2331 f:2292
+bceimmnorst v:2244 q:2078 x:2018 z:1977
+bceimmnorst j:1902
+bceinrrsttu k:2120 f:1904 y:1898 q:1842
+bceinrrsttu v:1786 w:1785 j:1678
+bddeeillrst f:2111 v:2009 w:1959 y:1775
+bddeeillrst k:1763 q:1694
+bdeefilmrsu v:2309 k:2235 w:2086 x:2025
+bdeefilmrsu q:1993 z:1946 j:1930
+bdeegoprstu y:2400 v:2316 w:2280 f:2180
+bdeegoprstu k:2153 x:2078 q:2003 j:1991
+bdeegoprstu z:1938
+bdeeilmnrsw v:2402 q:1900 x:1836 z:1807
+bdeeilmnrsw j:1756
+bdeelorstyy w:1656
+bdeginprsuy k:2184 f:2037 w:1956 v:1839
+bdeginprsuy q:1775 j:1739 x:1730 z:1727
+bdeiklnprsu w:2359 v:2294 j:2205 q:2195
+bdeiklnprsu z:2152 x:2134
+bdeimorstwy v:2061 q:1926 z:1812 x:1810
+bdeimorstwy j:1749
+bdelnnorsst w:1768
+beiklmnrstu v:2655 w:2653 q:2601 j:2547
+beiklmnrstu z:2527 x:2486
+bemnooprsty w:1697 k:1654
+ccdeemorsst p:2015
+cceegimrsst p:1656
+cddeelmorss p:1785
+cddeilopssu b:1844 k:1836 f:1695 y:1692
+cddeilorsss p:1992 h:1713
+cdeeilppstu m:2041 h:1885 k:1854 f:1701
+cdefhilrstt k:2087 w:2009 v:1714
+cdeggiorstt p:2032 h:1956
+cdehimossty k:1888 w:1759
+cdeiiklmnos v:2041 w:1973 q:1808 z:1802
+cdeiiklmnos x:1768 j:1664
+ceeeiilmnrs p:1666
+ceefhnoprsu k:1757 w:1671
+ceeginnorrs p:2479 v:2207 h:2155 f:1952
+ceeginnorrs w:1882 b:1832 m:1827 k:1807
+ceehhimorst p:3084 b:2368 w:2263 v:2256
+ceehhimorst k:2231 f:2138 y:2088 q:1975
+ceehhimorst x:1966 z:1874 j:1739
+ceehillmrst p:2750 f:2403 k:2248 b:2240
+ceehillmrst y:2213 w:2110 v:2078 q:1932
+ceehillmrst x:1752 z:1669
+ceeiiprsstu k:2481 v:2428 f:2348 b:2292
+ceeiiprsstu q:2202 y:2156 w:2090 x:2061
+ceeiiprsstu z:1984 j:1974
+ceghimnrsty k:2110 w:2092 f:1917 v:1684
+ceghimnrsty q:1680
+cegiinrsttt h:1770
+cegimmrrstu p:1746
+cehiknnoors w:1720
+ceilmnopstz q:1944 j:1783
+ceilmoprsuw v:2394 x:2062 q:2003 z:1969
+ceilmoprsuw j:1955
+ceilmrstuyy p:2256 b:2014 k:1798 f:1669
+ceilnpsstuw q:1693
+ceiloorsstv q:2033 x:1980 z:1936 j:1888
+ceinoprrssw v:1826
+ceklnorstuv j:1931 q:1906 z:1851 x:1849
+cilmnoosstu p:2149 b:1734
+ddeefgilrrs v:1748
+deeffginrst h:2646 c:2620 m:2564 p:2508
+deeffginrst b:2487 v:2486 w:2433 y:2268
+deeffginrst k:2263 q:2236 x:2067 z:1989
+deeffginrst j:1893
+deehilnosuu p:1707 m:1681
+deeiijlnrst q:2021
+deeiilmnoss p:2549 b:2278 f:2222 v:2123
+deeiilmnoss k:2111 w:2057 y:1917 z:1873
+deeiilmnoss q:1774 x:1747
+deeloprsttt y:1920 w:1771 b:1729
+deennorstuv x:1989 q:1918 j:1854 z:1853
+defgioorsty w:1684
+defhillosst w:1681
+defijoprstu q:2073
+deggillnsst u:1937
+deggilmnrsy w:1675
+deggimnrrsu p:2020 b:1861
+deghiknosst w:2096
+degiknnnors w:1707
+degilmnrtuy f:2161 k:1756 w:1695
+deginnorrst p:3658 c:3382 h:3154 w:3092
+deginnorrst m:2935 b:2829 v:2686 f:2684
+deginnorrst y:2566 k:2504 q:2281 z:2117
+deginnorrst j:2116 x:2089
+deginnrsstu p:3515 b:3221 h:3155 m:3138
+deginnrsstu c:3085 f:2804 w:2669 k:2648
+deginnrsstu y:2556 v:2500 q:2402 j:2237
+deginnrsstu x:2208 z:2179
+dehiknorstu w:3833 v:3467 q:3168 j:3141
+dehiknorstu z:3013 x:2969
+dehilnosuyy p:1786
+dehooorrstu p:1878
+deillnorsuy f:2532 k:2253 v:2243 w:2211
+deillnorsuy j:1712 q:1699 x:1656 z:1652
+deinpprstuy k:2194 f:1960 w:1952 q:1884
+deinpprstuy v:1846 z:1718 j:1694 x:1693
+eeeilnorsst p:4632 c:4359 d:4139 m:3685
+eeeilnorsst g:3663 h:3541 v:3465 u:3370
+eeeilnorsst f:3189 k:3181 b:2997 w:2902
+eeeilnorsst y:2709 q:2657 x:2409 z:2348
+eeeilnorsst j:2270
+eefilnooprs v:2157 k:2141 w:1890 x:1726
+eefilnooprs q:1694 z:1689
+eegginrstuy v:1953 f:1887 w:1813 k:1789
+eegginrstuy q:1754
+eeghlorstuw v:1840
+eegilorstuy v:2571 f:2537 k:2020 w:1932
+eegilorstuy q:1847 z:1758 j:1659 x:1658
+eegimnnostt p:1872
+eehilmorrst p:3848 b:2900 v:2877 f:2868
+eehilmorrst w:2744 y:2549 k:2378 q:2257
+eehilmorrst x:2075 z:2057 j:1929
+eehimnpprst w:2036 y:2036 k:1960 q:1919
+eehimnpprst v:1897 f:1833 b:1808 x:1771
+eehimnpprst z:1690
+eeiklnrstwy v:2365 q:2009 j:1829 x:1825
+eeiklnrstwy z:1789
+eeillnrsstt o:3098 p:3079 d:2906 u:2791
+eeillnrsstt g:2767 c:2684 f:2483 m:2472
+eeillnrsstt k:2435 v:2412 h:2397 b:2352
+eeillnrsstt w:2341 y:2241 q:2212 x:1933
+eeillnrsstt j:1805 z:1800
+efhikloorst w:2247 v:1943 z:1774 q:1736
+efhikloorst x:1715 j:1699
+efiklrrsstu v:1684
+eghiilnooss p:1819 m:1662
+egiklnprstw v:1882 q:1798 j:1722 z:1717
+egiklnprstw x:1686
+eginoprssuw v:2528 q:2116 j:2106 z:2103
+eginoprssuw x:2081
+ehhiknorrst w:1825
+ehhloprstuy f:1859 w:1788 k:1671 v:1660
+ehioprsstuv q:2655 z:2474 j:2468 x:2468
+eiilnorsttt p:2521 g:2507 c:2454 d:2445
+eiilnorsttt m:2246 u:2157 b:2023 h:1987
+eiilnorsttt f:1889 k:1842 w:1790 v:1758
+eiilnorsttt y:1658
+eilmnopprrs y:1927 k:1922 f:1904 b:1883
+eilmnopprrs v:1753 w:1745
+einnoopprsu g:1981 c:1714
+elnorrrsttu c:1688
+emoprssttuu b:1876 y:1734 f:1667

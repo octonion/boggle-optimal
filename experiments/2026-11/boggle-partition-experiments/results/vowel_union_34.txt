@@ -1,0 +1,11 @@
+0 fixed_types= tested=495 passed=495 maxbound=10243 boards_tested=119750400 boards_passed=119750400
+1 fixed_types=a tested=1980 passed=1980 maxbound=10243 boards_tested=119750400 boards_passed=119750400
+2 fixed_types=ar tested=15840 passed=15820 maxbound=10188 boards_tested=119750400 boards_passed=119599200
+3 fixed_types=art tested=110740 passed=108566 maxbound=8301 boards_tested=119599200 boards_passed=117251280
+4 fixed_types=arts tested=1628490 passed=1137230 maxbound=5432 boards_tested=117251280 boards_passed=81880560
+5 fixed_types=artsl tested=4548920 passed=1209424 maxbound=4132 boards_tested=81880560 boards_passed=21769632
+6 fixed_types=artsli tested=3628272 passed=28488 maxbound=2746 boards_tested=21769632 boards_passed=170928
+7 fixed_types=artslin tested=85464 passed=520 maxbound=1962 boards_tested=170928 boards_passed=1040
+8 fixed_types=artslinp tested=1040 passed=0 maxbound=1651 boards_tested=1040 boards_passed=0
+9 fixed_types=artslinpd tested=0 passed=0 maxbound=0 boards_tested=0 boards_passed=0
+best_or_threshold=1651 build=0.0150483 total=344.293

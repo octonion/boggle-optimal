@@ -1,0 +1,3 @@
+adeeilnprst b:9072 h:9576 q:7779 x:7472
+adeeilnrsst b:8078 h:8038 p:10243 q:6571 x:5963
+adeeilnrstt b:7304 h:6928 p:8713 q:5948 x:5410

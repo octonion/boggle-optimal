@@ -1,0 +1,2 @@
+best 1651 board srepetaldnis nodes 27265726 leaves 127964 cuts 18281098
+seconds 9.66771

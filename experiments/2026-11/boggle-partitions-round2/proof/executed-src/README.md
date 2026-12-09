@@ -1,0 +1,1 @@
+These two files are byte-for-byte copies of the sources used in the credited full 3×4 run. Compile either with GNU C++20, `-O3 -march=native`, then use the replay instructions in the main README. The corresponding files under `src/` have been reformatted for readability.

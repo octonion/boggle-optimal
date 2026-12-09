@@ -1,0 +1,10 @@
+bag orbits words optimum maxV maxC maxVp maxCm witnessVplus witnessCminus winner elapsed_s
+adeelprst 22680 633 545 81 480 68 477 deslatper delratpes deslatper 0.234897
+abeelprst 22680 538 492 77 415 74 418 berlatpes berlatpes berlatpes 0.204675
+aceelprst 22680 633 523 78 456 73 458 celsatper ceslatper ceslatper 0.185988
+aeeflprst 22680 518 422 69 372 62 383 feltarsep ferlespat ferlatpes 0.112241
+aeeglprst 22680 569 511 95 441 95 435 lesgatrep getraspel getraspel 0.113507
+aeehlprst 22680 583 441 79 370 69 375 eapltrhes hestarlep hestarlep 0.117009
+aeelmprst 22680 605 501 88 432 74 435 lesparmet lespatmer lesparmet 0.114676
+aeelnprst 22680 605 469 98 414 93 408 lensatper lanpetres lenpatres 0.116513
+aeelprstx 22680 456 392 84 329 74 336 lesxatper perlasxet perlatxes 0.0909582

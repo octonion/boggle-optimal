@@ -1,0 +1,4 @@
+hit eesatrlpx sextalrep 392
+hit eesatrlpx reptalsex 392
+bags 5970 nodes 6330252 leaves 75 cuts 4831696 hits 2
+seconds 6.22284

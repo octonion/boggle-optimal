@@ -1,0 +1,29 @@
+Dictionary: ENABLE2K, 173,528 unique lowercase word strings. The Q tile
+emits Qu; a bare q in a word has no witness. Scores use raw letter length.
+A word using different physical copies of the same letter may have several
+witnesses. Their bits are ORed before scoring the word. Score weights and
+all bounds are integral. The inventory score is computed again in the
+geometry solver and compared to the independent census for every input line.
+
+Thresholds for a certificate are inclusive. An internal node is cut iff its
+upper bound is strictly below the required score. When optimizing a single
+bag from scratch, an internal node may also be cut at equality with an
+attained incumbent; in this mode the solver only seeks one maximizing board.
+
+Every named-tile witness uses distinct physical tile IDs and contains exactly
+the consecutive unordered tile pairs required by its word. Assigning tile
+positions can only delete witnesses. At a full placement, a surviving
+witness is precisely a legal spelling path. Thus the partial bound is
+admissible, and the score at a leaf is exact.
+
+Equal tiles are ordered by position within their name order; for geometric
+symmetry we choose a least position under the pointwise stabilizer of the
+already placed tiles. A lexicographically least tuple among all transformed
+and renamed versions of a board satisfies both filters, so none are lost.
+Extra geometric duplicates can survive and are identified when stating
+uniqueness up to D4 (3x3) or the rectangle group of order four (3x4).
+
+The full 3x3 global search also ran to completion under GCC undefined-
+behavior and bounds sanitizers with precisely the recorded node and leaf
+counts. An independent Python solver rescore.py enumerates all self-
+avoiding paths and checks membership directly against the dictionary.

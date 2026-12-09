@@ -1,0 +1,4 @@
+D4 orbits overall 63
+distance best D4_orbits_at_best example D4_orbits_at_or_above_500
+0 545 1 deslatper 42
+2 493 1 elprasset 0

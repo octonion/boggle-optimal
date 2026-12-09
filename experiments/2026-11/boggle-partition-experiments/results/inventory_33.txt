@@ -1,0 +1,1 @@
+tiles 9 scanned 52451256 cutoff 545 survived 36577 max 2234 example aegilnrst seconds 0.852387

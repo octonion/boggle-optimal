@@ -1,0 +1,4 @@
+hit eesatrldp sedtalrep 545
+hit eesatrldp reptalsed 545
+bags 36577 nodes 61336311 leaves 28061 cuts 45030246 hits 2
+seconds 17.7091

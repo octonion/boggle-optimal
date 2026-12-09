@@ -62,3 +62,5 @@ Reference: Dan Vanderkam, [A Computational Proof of the Highest-Scoring Boggle B
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+[November inventory, partition and cardinality experiments](experiments/2026-11/). The archived round-two report gives the dictionary hash and the exact scope of each search.

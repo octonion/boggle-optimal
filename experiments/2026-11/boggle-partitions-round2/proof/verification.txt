@@ -1,0 +1,5 @@
+covered {'bags': 3556076, 'nodes': 8910077114, 'exact allocations': 1385017}
+first engine 694550 second engine 2861526
+hit adeeilnprsst srepetaldnis
+emitted records 1
+coverage and shard hash checks passed

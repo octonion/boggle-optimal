@@ -1,0 +1,19 @@
+boards 181440 words 2677 checksum 65214840 runtime 2.68838
+stripe_error 2 count 30240 maximum 1651 board perslatesind
+stripe_error 4 count 120960 maximum 1328 board perslateisnd
+stripe_error 6 count 30240 maximum 1017 board persltensaid
+condition 0 key 0 max 1651 initial_parts 279 1372
+condition 0 classes 1 bounds 1651 1651 1669 1651 1674 1664 1651
+exceed_classes 0 0 1 0 1 1 0
+exceed_boards 0 0 181440 0 181440 181440 0
+condition 1 classes 8 bounds 1651 1651 1669 1651 1672 1664 1651
+exceed_classes 0 0 1 0 1 1 0
+exceed_boards 0 0 20160 0 20160 20160 0
+condition 2 classes 84 bounds 1651 1651 1669 1651 1674 1664 1651
+exceed_classes 0 0 1 0 1 1 0
+exceed_boards 0 0 2160 0 2160 2160 0
+condition 3 key 0 max 1651 initial_parts 279 1372
+condition 3 key 1 max 1056 initial_parts 200 932
+condition 3 classes 2 bounds 1651 1651 1669 1651 1674 1664 1651
+exceed_classes 0 0 1 0 1 1 0
+exceed_boards 0 0 166704 0 166704 166704 0

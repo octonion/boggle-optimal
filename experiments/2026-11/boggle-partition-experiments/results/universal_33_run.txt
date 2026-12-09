@@ -1,0 +1,2 @@
+setup_seconds 0.70156 board_orbits 45360
+bags 36577 coarse 391599 blocks 2656972 hits 2 total_seconds 6.10451 threads 8

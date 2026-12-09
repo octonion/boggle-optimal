@@ -1,0 +1,8 @@
+D4 orbits overall 7577
+distance best D4_orbits_at_best example D4_orbits_at_or_above_500
+0 545 1 deslatper 42
+1 448 1 idreaetsl 0
+all distance-1 maximizers: idreaetsl
+2 493 1 elprasset 0
+3 470 1 egrnaeits 0
+4 420 1 acspresed 0
